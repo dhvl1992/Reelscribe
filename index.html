@@ -4,8 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ReelScribe · dhvl1992</title>
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#121214">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <!-- Shared look + one installable app (dhvl1992) for everything — see /DESIGN.md in the hub repo -->
 <link rel="stylesheet" href="/theme.css">
 <link rel="manifest" href="/manifest.json">
@@ -41,15 +42,9 @@
   .msg{font-size:var(--fs-sm); color:var(--muted); margin-top:var(--s1); min-height:20px}
   .msg a{color:var(--accent); text-decoration:none}
   .msg button{border:0; background:none; color:var(--accent); padding:0; font:inherit; cursor:pointer}
-  /* ---------- Gold-on-charcoal layer (DESIGN.md) ---------- */
-  .pick{background:none; box-shadow:inset 0 0 0 1px var(--line-2); border-radius:var(--r-card); min-height:170px; transition:background .2s}
-  .pick:hover{background:rgba(201,169,110,.03)}
-  .pick b{font-size:var(--fs-label); text-transform:uppercase; letter-spacing:var(--track-sm); color:var(--accent)}
-  .step-top{font-size:var(--fs-label); text-transform:uppercase; letter-spacing:var(--track-sm)}
-  .step-top .pc{font-variant-numeric:tabular-nums}
-  .track{height:1px; border-radius:0; background:var(--line)}
-  .fill{border-radius:0}
-  .result-head h2{font-size:var(--fs-label); text-transform:uppercase; letter-spacing:var(--track); font-weight:400}
+  /* ---------- iPhone layer (DESIGN.md) ---------- */
+  .pick b{font-weight:600}
+  .result-head h2{font-size:22px; font-weight:700; letter-spacing:-.02em}
 </style>
 </head>
 <body>
